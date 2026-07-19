@@ -1,0 +1,32 @@
+{
+  "release_id": "payments-api-2026.07.19.1",
+  "service": "payments-api",
+  "version": "2026.07.19.1",
+  "environment": "production",
+  "evaluated_at": "2026-07-19T13:00:00Z",
+  "evidence_generated_at": "2026-07-19T12:30:00Z",
+  "ci": {
+    "status": "passed",
+    "failed_tests": 0,
+    "coverage_percent": 88
+  },
+  "security": {
+    "scan_status": "completed",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 2,
+    "artifact_signed": true
+  },
+  "rollback": {
+    "documented": true,
+    "tested": true,
+    "last_tested_at": "2026-07-01T12:00:00Z"
+  },
+  "observability": {
+    "dashboard_available": true,
+    "alerts_configured": true,
+    "change_window_confirmed": true
+  },
+  "approvals": {
+    "technical_owner": true
+  }
+}
